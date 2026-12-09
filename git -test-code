@@ -1,7 +1,7 @@
 
 provider "azurerm" {
   features {}
-  subscription_id = "YOUR-SUBSCRIPTION-ID"
+
 }
 
 resource "azurerm_resource_group" "rg" {
